@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare AI | Smart Plant Health</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌿 PlantCare AI</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#analyze">Analyze Plant</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <p class="tagline">AI POWERED PLANT HEALTH ASSISTANT</p>
+            <h1>Keep Your Plants <span>Healthy & Happy</span></h1>
+            <p class="intro">
+                Upload a picture of your plant leaf and let AI help
+                you understand its health and care needs.
+            </p>
+            <a href="#analyze" class="main-button">Analyze Your Plant</a>
+        </section>
+
+        <section class="analyzer" id="analyze">
+            <h2>Plant Health Analysis</h2>
+            <p>Upload a clear image of a plant leaf to get started.</p>
+
+            <form id="uploadForm">
+                <input type="file" id="plantImage"
+                       name="plant_image" accept="image/*" required>
+
+                <div id="preview"></div>
+
+                <button type="submit" id="analyzeButton">
+                    Analyze Plant
+                </button>
+            </form>
+
+            <div id="result"></div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About PlantCare AI</h2>
+            <p>
+                PlantCare AI aims to make plant health information
+                more accessible using Artificial Intelligence.
+                It helps users understand possible plant health
+                problems and discover suitable care practices.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>PlantCare AI | Supporting SDG 15 – Life on Land 🌍</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
